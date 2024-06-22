@@ -1,0 +1,1 @@
+How Trustbadge widgets are presented in the host app
